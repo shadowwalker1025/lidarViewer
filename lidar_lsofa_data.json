@@ -1,0 +1,806 @@
+{
+  "lidar_lsofa": {
+    "targetParent": "wall",
+    "captured2DInfo": {
+      "size": {
+        "x": 3.6898999214172363,
+        "y": 2.5361328125,
+        "z": 2.160788234323263
+      },
+      "imageinfo": {
+        "top": {
+          "image": "top.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/top.png",
+          "imagesize": {
+            "x": 256,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 123
+              },
+              {
+                "x": 73,
+                "y": 124
+              },
+              {
+                "x": 76,
+                "y": 128
+              },
+              {
+                "x": 82,
+                "y": 123
+              },
+              {
+                "x": 174,
+                "y": 124
+              },
+              {
+                "x": 177,
+                "y": 128
+              },
+              {
+                "x": 183,
+                "y": 123
+              },
+              {
+                "x": 256,
+                "y": 122
+              },
+              {
+                "x": 255,
+                "y": 0
+              }
+            ],
+            [
+              {
+                "x": 109,
+                "y": 128
+              },
+              {
+                "x": 120,
+                "y": 127
+              }
+            ],
+            [
+              {
+                "x": 135,
+                "y": 128
+              },
+              {
+                "x": 146,
+                "y": 127
+              }
+            ]
+          ]
+        },
+        "bottom": {
+          "image": "bottom.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/bottom.png",
+          "imagesize": {
+            "x": 256,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 76,
+                "y": 1
+              },
+              {
+                "x": 73,
+                "y": 5
+              },
+              {
+                "x": 0,
+                "y": 6
+              },
+              {
+                "x": 1,
+                "y": 128
+              },
+              {
+                "x": 256,
+                "y": 127
+              },
+              {
+                "x": 255,
+                "y": 5
+              },
+              {
+                "x": 182,
+                "y": 4
+              },
+              {
+                "x": 180,
+                "y": 0
+              },
+              {
+                "x": 175,
+                "y": 1
+              },
+              {
+                "x": 173,
+                "y": 5
+              },
+              {
+                "x": 81,
+                "y": 4
+              },
+              {
+                "x": 78,
+                "y": 0
+              }
+            ],
+            [
+              {
+                "x": 110,
+                "y": 1
+              },
+              {
+                "x": 118,
+                "y": 0
+              }
+            ],
+            [
+              {
+                "x": 136,
+                "y": 1
+              },
+              {
+                "x": 145,
+                "y": 0
+              }
+            ]
+          ]
+        },
+        "left": {
+          "image": "left.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/left.png",
+          "imagesize": {
+            "x": 128,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 128
+              },
+              {
+                "x": 121,
+                "y": 127
+              },
+              {
+                "x": 122,
+                "y": 78
+              },
+              {
+                "x": 128,
+                "y": 77
+              },
+              {
+                "x": 127,
+                "y": 70
+              },
+              {
+                "x": 121,
+                "y": 69
+              },
+              {
+                "x": 122,
+                "y": 15
+              },
+              {
+                "x": 128,
+                "y": 14
+              },
+              {
+                "x": 127,
+                "y": 7
+              },
+              {
+                "x": 121,
+                "y": 6
+              },
+              {
+                "x": 122,
+                "y": 0
+              }
+            ]
+          ]
+        },
+        "right": {
+          "image": "right.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/right.png",
+          "imagesize": {
+            "x": 128,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 5,
+                "y": 1
+              },
+              {
+                "x": 6,
+                "y": 7
+              },
+              {
+                "x": 0,
+                "y": 8
+              },
+              {
+                "x": 1,
+                "y": 15
+              },
+              {
+                "x": 7,
+                "y": 16
+              },
+              {
+                "x": 6,
+                "y": 70
+              },
+              {
+                "x": 0,
+                "y": 71
+              },
+              {
+                "x": 1,
+                "y": 78
+              },
+              {
+                "x": 7,
+                "y": 79
+              },
+              {
+                "x": 9,
+                "y": 128
+              },
+              {
+                "x": 128,
+                "y": 127
+              },
+              {
+                "x": 127,
+                "y": 0
+              }
+            ]
+          ]
+        },
+        "front": {
+          "image": "front.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/front.png",
+          "imagesize": {
+            "x": 256,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 128
+              },
+              {
+                "x": 256,
+                "y": 127
+              },
+              {
+                "x": 255,
+                "y": 0
+              }
+            ]
+          ]
+        },
+        "back": {
+          "image": "back.png",
+          "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/5d9b1d3e3cc63e4db5447635/back.png",
+          "imagesize": {
+            "x": 256,
+            "y": 128,
+            "scale": 69.3785754226294
+          },
+          "pathpoints": [
+            [
+              {
+                "x": 2,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 128
+              },
+              {
+                "x": 256,
+                "y": 127
+              },
+              {
+                "x": 255,
+                "y": 0
+              }
+            ]
+          ]
+        }
+      },
+      "box3Info": {
+        "center": [
+          0.001949906349182129,
+          1.26806640625,
+          1.0634941179305315
+        ],
+        "max": [
+          1.8468998670578003,
+          2.5361328125,
+          2.143888235092163
+        ],
+        "min": [
+          -1.843000054359436,
+          0,
+          -0.016899999231100082
+        ],
+        "size": [
+          3.6898999214172363,
+          2.5361328125,
+          2.160788234323263
+        ]
+      }
+    },
+    "elementCategory": "fixture",
+    "code": "RPTBRVNU_00071",
+    "name": "white laminated double drawer vanity unit",
+    "category": "5d2dc25ef4be18718c98ba32",
+    "_id": "5d9b1d3e3cc63e4db5447635",
+    "prodPartList": [
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_BACK",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_BACK.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_BACK.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_BACK_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_BOTTEM",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_BOTTEM.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_BOTTEM.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_BOTTEM_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_DESK1",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DESK1.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DESK1.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_DESK1_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_DESK2",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DESK2.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DESK2.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_DESK2_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_DOC",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DOC.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DOC.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_DOC_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_DRAW",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DRAW.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_DRAW.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_DRAW_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_HANDLE",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_HANDLE.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_HANDLE.drc"
+        },
+        "texture": {
+          "color": [
+            0.8392156862745098,
+            0.8392156862745098,
+            0.8392156862745098
+          ],
+          "name": "RPTBRVNU_00071_HANDLE_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": true,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_LSIDE",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_LSIDE.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_LSIDE.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_LSIDE_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_RSIDE",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_RSIDE.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_RSIDE.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_RSIDE_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_TOP",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_TOP.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_TOP.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_TOP_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      },
+      {
+        "drcFile": {
+          "name": "RPTBRVNU_00071_WBASIN",
+          "objpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_WBASIN.obj",
+          "type": "geometry",
+          "drcpath": "https://foyrproductmaster.s3.amazonaws.com/assestgroup/00000350-0000-4036-8000-00B000000D30/webglassets/RPTBRVNU_00071_WBASIN.drc"
+        },
+        "texture": {
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "name": "RPTBRVNU_00071_WBASIN_MTL",
+          "type": "material",
+          "materialType": "MeshPhongMaterial",
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "specular": [
+            0.06666666666666667,
+            0.06666666666666667,
+            0.06666666666666667
+          ],
+          "shininess": 30,
+          "isEnvEnabled": false,
+          "side": 0,
+          "opacity": 1,
+          "transparent": false,
+          "reflectivity": 1,
+          "textureSize": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          }
+        }
+      }
+    ]
+  }
+}

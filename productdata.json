@@ -1,0 +1,2664 @@
+{
+    "statusCode": 200,
+    "message": "Fetched cluster data succesfully",
+    "data": [
+        {
+            "productClusterMetadata": {
+                "scene": {
+                    "children": [
+                        {
+                            "type": "fpelement",
+                            "name": "Element 1",
+                            "uuid": "2D099E5D-E834-4DF1-A5A4-41BED98974A2",
+                            "position": [
+                                0,
+                                0,
+                                0
+                            ],
+                            "rotation": [
+                                0,
+                                0,
+                                0,
+                                "XYZ"
+                            ],
+                            "scale": [
+                                1,
+                                1,
+                                1
+                            ],
+                            "visible": true,
+                            "userData": {
+                                "dockingtype": "custom"
+                            },
+                            "referencedParent": null,
+                            "referencedChild": {},
+                            "ghostGroup": null,
+                            "ghostGroupEditor": null,
+                            "isInGhostMode": false,
+                            "elementCategory": "fixture",
+                            "targetParents": {
+                                "Option 0": "fixture",
+                                "Option 1": "floor"
+                            },
+                            "targetParentCount": 2,
+                            "targetParentCategory": {
+                                "fixture": "fixture",
+                                "floor": "floor"
+                            },
+                            "connectedElements": {},
+                            "connectedElementCount": 0,
+                            "elementTranslateProperties": "",
+                            "elementRotationProperties": "",
+                            "elementScaleProperties": "",
+                            "assetsInfoMap": {
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL": "material",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3": "geometry",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL": "material"
+                            },
+                            "dockingAssetsInfoMap": {
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC": "geometry"
+                            },
+                            "templateInfoMap": {
+                                "6447ac3691633617b1c2e3b1": "tempalte"
+                            },
+                            "clusterInfoMap": {},
+                            "productInfoMap": {},
+                            "captured2DInfo": {
+                                "size": {
+                                    "x": 15.29596996307373,
+                                    "y": 2.4124081800691783,
+                                    "z": 7.768399715423584
+                                },
+                                "imageinfo": {
+                                    "top": {
+                                        "image": "top.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/top.png",
+                                        "imagesize": {
+                                            "x": 256,
+                                            "y": 128,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 2,
+                                                    "y": 0
+                                                },
+                                                {
+                                                    "x": 0,
+                                                    "y": 3
+                                                },
+                                                {
+                                                    "x": 3,
+                                                    "y": 53
+                                                },
+                                                {
+                                                    "x": 18,
+                                                    "y": 52
+                                                },
+                                                {
+                                                    "x": 21,
+                                                    "y": 56
+                                                },
+                                                {
+                                                    "x": 162,
+                                                    "y": 55
+                                                },
+                                                {
+                                                    "x": 164,
+                                                    "y": 128
+                                                },
+                                                {
+                                                    "x": 238,
+                                                    "y": 126
+                                                },
+                                                {
+                                                    "x": 236,
+                                                    "y": 53
+                                                },
+                                                {
+                                                    "x": 253,
+                                                    "y": 53
+                                                },
+                                                {
+                                                    "x": 256,
+                                                    "y": 50
+                                                },
+                                                {
+                                                    "x": 253,
+                                                    "y": 0
+                                                },
+                                                {
+                                                    "x": 17,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    "bottom": {
+                                        "image": "bottom.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/bottom.png",
+                                        "imagesize": {
+                                            "x": 256,
+                                            "y": 128,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 163,
+                                                    "y": 1
+                                                },
+                                                {
+                                                    "x": 161,
+                                                    "y": 73
+                                                },
+                                                {
+                                                    "x": 3,
+                                                    "y": 75
+                                                },
+                                                {
+                                                    "x": 0,
+                                                    "y": 78
+                                                },
+                                                {
+                                                    "x": 1,
+                                                    "y": 126
+                                                },
+                                                {
+                                                    "x": 255,
+                                                    "y": 127
+                                                },
+                                                {
+                                                    "x": 255,
+                                                    "y": 77
+                                                },
+                                                {
+                                                    "x": 251,
+                                                    "y": 74
+                                                },
+                                                {
+                                                    "x": 236,
+                                                    "y": 75
+                                                },
+                                                {
+                                                    "x": 239,
+                                                    "y": 65
+                                                },
+                                                {
+                                                    "x": 238,
+                                                    "y": 7
+                                                },
+                                                {
+                                                    "x": 235,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    "left": {
+                                        "image": "left.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/left.png",
+                                        "imagesize": {
+                                            "x": 128,
+                                            "y": 32,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 3,
+                                                    "y": 1
+                                                },
+                                                {
+                                                    "x": 0,
+                                                    "y": 3
+                                                },
+                                                {
+                                                    "x": 1,
+                                                    "y": 32
+                                                },
+                                                {
+                                                    "x": 128,
+                                                    "y": 30
+                                                },
+                                                {
+                                                    "x": 125,
+                                                    "y": 14
+                                                },
+                                                {
+                                                    "x": 54,
+                                                    "y": 16
+                                                },
+                                                {
+                                                    "x": 50,
+                                                    "y": 10
+                                                },
+                                                {
+                                                    "x": 19,
+                                                    "y": 9
+                                                },
+                                                {
+                                                    "x": 15,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    "right": {
+                                        "image": "right.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/right.png",
+                                        "imagesize": {
+                                            "x": 128,
+                                            "y": 32,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 112,
+                                                    "y": 1
+                                                },
+                                                {
+                                                    "x": 108,
+                                                    "y": 10
+                                                },
+                                                {
+                                                    "x": 76,
+                                                    "y": 11
+                                                },
+                                                {
+                                                    "x": 73,
+                                                    "y": 16
+                                                },
+                                                {
+                                                    "x": 2,
+                                                    "y": 15
+                                                },
+                                                {
+                                                    "x": 1,
+                                                    "y": 31
+                                                },
+                                                {
+                                                    "x": 128,
+                                                    "y": 31
+                                                },
+                                                {
+                                                    "x": 127,
+                                                    "y": 2
+                                                },
+                                                {
+                                                    "x": 124,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    "front": {
+                                        "image": "front.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/front.png",
+                                        "imagesize": {
+                                            "x": 256,
+                                            "y": 32,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 19,
+                                                    "y": 1
+                                                },
+                                                {
+                                                    "x": 16,
+                                                    "y": 11
+                                                },
+                                                {
+                                                    "x": 3,
+                                                    "y": 11
+                                                },
+                                                {
+                                                    "x": 0,
+                                                    "y": 14
+                                                },
+                                                {
+                                                    "x": 1,
+                                                    "y": 32
+                                                },
+                                                {
+                                                    "x": 256,
+                                                    "y": 31
+                                                },
+                                                {
+                                                    "x": 255,
+                                                    "y": 13
+                                                },
+                                                {
+                                                    "x": 251,
+                                                    "y": 10
+                                                },
+                                                {
+                                                    "x": 238,
+                                                    "y": 12
+                                                },
+                                                {
+                                                    "x": 236,
+                                                    "y": 0
+                                                },
+                                                {
+                                                    "x": 90,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    },
+                                    "back": {
+                                        "image": "back.png",
+                                        "imageurl": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assets/redesign/thumbnails/6447ac36251ada179d307553/back.png",
+                                        "imagesize": {
+                                            "x": 256,
+                                            "y": 32,
+                                            "scale": 16.736434539163852
+                                        },
+                                        "pathpoints": [
+                                            [
+                                                {
+                                                    "x": 20,
+                                                    "y": 1
+                                                },
+                                                {
+                                                    "x": 17,
+                                                    "y": 12
+                                                },
+                                                {
+                                                    "x": 3,
+                                                    "y": 11
+                                                },
+                                                {
+                                                    "x": 0,
+                                                    "y": 14
+                                                },
+                                                {
+                                                    "x": 1,
+                                                    "y": 32
+                                                },
+                                                {
+                                                    "x": 256,
+                                                    "y": 31
+                                                },
+                                                {
+                                                    "x": 255,
+                                                    "y": 13
+                                                },
+                                                {
+                                                    "x": 251,
+                                                    "y": 10
+                                                },
+                                                {
+                                                    "x": 239,
+                                                    "y": 11
+                                                },
+                                                {
+                                                    "x": 236,
+                                                    "y": 0
+                                                },
+                                                {
+                                                    "x": 90,
+                                                    "y": 0
+                                                }
+                                            ]
+                                        ]
+                                    }
+                                },
+                                "box3Info": {
+                                    "center": [
+                                        -0.000014781951904296875,
+                                        1.1987040902022272,
+                                        0.006899833679199219
+                                    ],
+                                    "max": [
+                                        7.647970199584961,
+                                        2.4049081802368164,
+                                        3.891099691390991
+                                    ],
+                                    "min": [
+                                        -7.6479997634887695,
+                                        -0.007499999832361937,
+                                        -3.8773000240325928
+                                    ],
+                                    "size": [
+                                        15.29596996307373,
+                                        2.4124081800691783,
+                                        7.768399715423584
+                                    ]
+                                }
+                            },
+                            "parent": "12D90CD0-43BA-4BF4-962D-30EF5BA981B5",
+                            "children": [
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_DOC",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "50DDFC51-F612-4354-BF17-B5A5515A84D8",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "E3F47D0E-C54C-416E-9222-09492E3C0230",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {
+                                        "dockingmesh": true
+                                    },
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "861DD9D1-D88B-4EAB-80E2-F11AB1E043E9",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_A1",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "D3C33D6C-C52F-45DC-9D6E-76FFE51120D0",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "2CD77B4E-B8DB-4FED-9745-7D2811194E4D",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "F6EA7806-17CA-4DD2-AF59-AB6C59779D12",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_R1",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "56B36CEA-CE1D-4B1C-91A5-231E6D6714B4",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "94111E18-A9D0-4F59-B4AC-C8B47CF5388B",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "85888F6D-FFFB-4DBD-855E-79D3825925AF",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_R2",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "760541C6-0258-46AF-8179-D1A857AF41AB",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "42C0FA71-5BC4-44D8-A031-CA39BF56A381",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "F4179250-AA6D-4F31-95B9-77EA768A1DE0",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_A2",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "37517484-2849-4422-B406-98FE8A39A81E",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "0637B094-2953-4BB3-AAF2-CF1225233333",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "9A315BCE-EABE-4A10-AB46-F3A8C8BE13DC",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_R3",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "32143FC7-6B53-40AA-879B-00A9F55CC279",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "1259FBE1-C025-4C2C-A897-66398228E9FA",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "D39D8709-CD5D-45F0-B2C9-8F60170C489B",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_S1",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "C327BDFC-633C-4B80-9683-36B760421407",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "660A0326-1B5E-4646-8640-FC638A89C7E0",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "F29B4629-D70E-493B-BC21-9CEC42E05EF6",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_RUB",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "A5DC9530-B904-4F9E-8033-9A0E16BA079B",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "6FCA6316-22FA-44B7-A9D4-FCD5C84DD386",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "3068A8A8-00CE-49AF-A4E0-9A5552CBBB53",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_S4",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "34B40449-8BD1-4145-8D40-606A805B25EF",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "A0458E8F-46D6-4C43-86DB-8F2FDAD58981",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "ACA256C3-FD2C-4627-8656-83E7F1E8C8B9",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_S2",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "2DBB4075-E968-49C3-98AE-549A0B9B2EDF",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "3338C129-69FE-4E54-83AC-387CAE186E7F",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "DF796E75-31CB-4602-9151-EFDE5FB644EC",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                },
+                                {
+                                    "name": "CUSTM_07396_AJIA_MOSES_S3",
+                                    "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3",
+                                    "geomAssetGroup": "6447abb5251ada179d30752f",
+                                    "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL",
+                                    "materialAssetGroup": "6447abb5251ada179d30752f",
+                                    "selectedMaterialKey": "C5612BDB-46C5-442F-973C-179F4D081896",
+                                    "baseSizeKey": "",
+                                    "envMap": null,
+                                    "type": "fpprodpartinstance",
+                                    "uuid": "BE24317B-C2B5-42B8-A76A-AFB038496A94",
+                                    "position": [
+                                        0,
+                                        0,
+                                        0
+                                    ],
+                                    "rotation": [
+                                        0,
+                                        0,
+                                        0,
+                                        "XYZ"
+                                    ],
+                                    "scale": [
+                                        1,
+                                        1,
+                                        1
+                                    ],
+                                    "visible": true,
+                                    "renderOrder": 0,
+                                    "referencedParent": null,
+                                    "referencedChild": {},
+                                    "userData": {},
+                                    "useAsMovementPlan": false,
+                                    "useAsShape": false,
+                                    "shapeinfo": {
+                                        "plane": "xy",
+                                        "points": []
+                                    },
+                                    "meshForCollision": "none",
+                                    "actionOnClick": 0,
+                                    "actionOnHover": 0,
+                                    "actionOnDoubleClick": 0,
+                                    "actions": {
+                                        "type": "actions",
+                                        "actionOnClickMap": {},
+                                        "actionOnHoverMap": {},
+                                        "actionOnDoubleClickMap": {}
+                                    },
+                                    "eventActionMap": {
+                                        "onclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "onhover": {
+                                            "type": "None",
+                                            "data": {}
+                                        },
+                                        "ondoubleclick": {
+                                            "type": "None",
+                                            "data": {}
+                                        }
+                                    },
+                                    "productBasicProperties": {
+                                        "skippedparentsizes": {},
+                                        "skippedparentmaterials": {}
+                                    },
+                                    "isInGhostMode": false,
+                                    "sourceTemplateID": "6447ac3691633617b1c2e3b1",
+                                    "sourceProdPartUUID": "85E4E307-B9D6-4F84-90C1-596BCC9D7809",
+                                    "parent": "2D099E5D-E834-4DF1-A5A4-41BED98974A2"
+                                }
+                            ]
+                        }
+                    ],
+                    "type": "scene"
+                },
+                "templateMap": [
+                    {
+                        "templateMetadata": {
+                            "scene": {
+                                "children": [
+                                    {
+                                        "type": "fpprodgroup",
+                                        "name": "ProductGroup 1",
+                                        "uuid": "5D182E05-2DA1-48A2-86F6-46845F61F196",
+                                        "position": [
+                                            0,
+                                            0,
+                                            0
+                                        ],
+                                        "rotation": [
+                                            0,
+                                            0,
+                                            0,
+                                            "XYZ"
+                                        ],
+                                        "scale": [
+                                            1,
+                                            1,
+                                            1
+                                        ],
+                                        "visible": true,
+                                        "userData": {},
+                                        "referencedParent": null,
+                                        "referencedChild": {},
+                                        "ghostGroup": null,
+                                        "ghostGroupEditor": null,
+                                        "isInGhostMode": false,
+                                        "productBasicProperties": {
+                                            "sizes": {},
+                                            "materials": {},
+                                            "skippedparentsizes": {},
+                                            "skippedparentmaterials": {}
+                                        },
+                                        "parent": "764713C7-DE15-4EAA-AD40-271B020BCB30",
+                                        "children": [
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_DOC",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "50DDFC51-F612-4354-BF17-B5A5515A84D8",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "861DD9D1-D88B-4EAB-80E2-F11AB1E043E9",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "50DDFC51-F612-4354-BF17-B5A5515A84D8": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_A1",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "D3C33D6C-C52F-45DC-9D6E-76FFE51120D0",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "F6EA7806-17CA-4DD2-AF59-AB6C59779D12",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "D3C33D6C-C52F-45DC-9D6E-76FFE51120D0": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_R1",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "56B36CEA-CE1D-4B1C-91A5-231E6D6714B4",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "85888F6D-FFFB-4DBD-855E-79D3825925AF",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "56B36CEA-CE1D-4B1C-91A5-231E6D6714B4": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_R2",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "760541C6-0258-46AF-8179-D1A857AF41AB",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "F4179250-AA6D-4F31-95B9-77EA768A1DE0",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "760541C6-0258-46AF-8179-D1A857AF41AB": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_A2",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "37517484-2849-4422-B406-98FE8A39A81E",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "9A315BCE-EABE-4A10-AB46-F3A8C8BE13DC",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "37517484-2849-4422-B406-98FE8A39A81E": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_R3",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "32143FC7-6B53-40AA-879B-00A9F55CC279",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "D39D8709-CD5D-45F0-B2C9-8F60170C489B",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "32143FC7-6B53-40AA-879B-00A9F55CC279": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_S1",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "C327BDFC-633C-4B80-9683-36B760421407",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "F29B4629-D70E-493B-BC21-9CEC42E05EF6",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "C327BDFC-633C-4B80-9683-36B760421407": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_RUB",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "A5DC9530-B904-4F9E-8033-9A0E16BA079B",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "3068A8A8-00CE-49AF-A4E0-9A5552CBBB53",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "A5DC9530-B904-4F9E-8033-9A0E16BA079B": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_S4",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "34B40449-8BD1-4145-8D40-606A805B25EF",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "ACA256C3-FD2C-4627-8656-83E7F1E8C8B9",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "34B40449-8BD1-4145-8D40-606A805B25EF": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_S2",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "2DBB4075-E968-49C3-98AE-549A0B9B2EDF",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "DF796E75-31CB-4602-9151-EFDE5FB644EC",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "2DBB4075-E968-49C3-98AE-549A0B9B2EDF": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            },
+                                            {
+                                                "name": "CUSTM_07396_AJIA_MOSES_S3",
+                                                "geom": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3",
+                                                "geomAssetGroup": "6447abb5251ada179d30752f",
+                                                "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL",
+                                                "materialAssetGroup": "6447abb5251ada179d30752f",
+                                                "selectedMaterialKey": "C5612BDB-46C5-442F-973C-179F4D081896",
+                                                "envMap": null,
+                                                "type": "fpprodpart",
+                                                "uuid": "85E4E307-B9D6-4F84-90C1-596BCC9D7809",
+                                                "position": [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                                "rotation": [
+                                                    0,
+                                                    0,
+                                                    0,
+                                                    "XYZ"
+                                                ],
+                                                "scale": [
+                                                    1,
+                                                    1,
+                                                    1
+                                                ],
+                                                "visible": true,
+                                                "renderOrder": 0,
+                                                "referencedParent": null,
+                                                "referencedChild": {},
+                                                "userData": {},
+                                                "useAsMovementPlan": false,
+                                                "useAsShape": false,
+                                                "shapeinfo": {
+                                                    "plane": "xy",
+                                                    "points": []
+                                                },
+                                                "meshForCollision": "none",
+                                                "actionOnClick": 0,
+                                                "actionOnHover": 0,
+                                                "actionOnDoubleClick": 0,
+                                                "actions": {
+                                                    "type": "actions",
+                                                    "actionOnClickMap": {},
+                                                    "actionOnHoverMap": {},
+                                                    "actionOnDoubleClickMap": {}
+                                                },
+                                                "eventActionMap": {
+                                                    "onclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "onhover": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    },
+                                                    "ondoubleclick": {
+                                                        "type": "None",
+                                                        "data": {}
+                                                    }
+                                                },
+                                                "productBasicProperties": {
+                                                    "sizes": {},
+                                                    "materials": {
+                                                        "C5612BDB-46C5-442F-973C-179F4D081896": {
+                                                            "name": "Material 0",
+                                                            "material": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL"
+                                                        }
+                                                    },
+                                                    "skippedparentsizes": {},
+                                                    "skippedparentmaterials": {}
+                                                },
+                                                "isInGhostMode": false,
+                                                "parent": "5D182E05-2DA1-48A2-86F6-46845F61F196"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "type": "scene"
+                            },
+                            "assetGroupMap": [
+                                {
+                                    "assetMetadata": {
+                                        "assetgroupname": "CUSTM_07396_AJIA_MOSES",
+                                        "folderpath": "C:\\Users\\RUMANA~1.ADM\\AppData\\Local\\Temp\\FoyrPMAssetGroup\\00000420-0000-4008-9000-000970000009\\",
+                                        "hqasset": {
+                                            "assets": {
+                                                "lights": null,
+                                                "textures": [
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_RUB.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_S4.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_S3.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_S2.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_S1.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_R3.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_R2.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_A2.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_R1.jpg",
+                                                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/CUSTM_07396_AJIA_MOSES_A1.jpg"
+                                                ]
+                                            },
+                                            "geometries": [
+                                                "CUSTM_07396_AJIA_MOSES_RUB",
+                                                "CUSTM_07396_AJIA_MOSES_S4",
+                                                "CUSTM_07396_AJIA_MOSES_S3",
+                                                "CUSTM_07396_AJIA_MOSES_S2",
+                                                "CUSTM_07396_AJIA_MOSES_S1",
+                                                "CUSTM_07396_AJIA_MOSES_R3",
+                                                "CUSTM_07396_AJIA_MOSES_R2",
+                                                "CUSTM_07396_AJIA_MOSES_A2",
+                                                "CUSTM_07396_AJIA_MOSES_R1",
+                                                "CUSTM_07396_AJIA_MOSES_A1"
+                                            ],
+                                            "materials": [
+                                                "CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_S4_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_S3_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_S2_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_S1_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_R3_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_R2_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_A2_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_R1_MTL",
+                                                "CUSTM_07396_AJIA_MOSES_A1_MTL"
+                                            ],
+                                            "maxfilepath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/hqasset.max",
+                                            "vrayfilepath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/hqassets/vrscenedir.zip"
+                                        },
+                                        "sourcefilepath": "C:\\Users\\RUMANA~1.ADM\\AppData\\Local\\Temp\\FoyrPMAssetGroup\\00000420-0000-4008-9000-000970000009\\sourceassets\\",
+                                        "sourcemaxfile": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/sourceassets/CUSTM_07396_AJIA_MOSES.max",
+                                        "webglasset": {
+                                            "geometries": {
+                                                "CUSTM_07396_AJIA_MOSES_A1": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_A1",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A1.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A1.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_A2": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_A2",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A2.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A2.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_DOC": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_DOC",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_DOC.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_DOC.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R1": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R1",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R1.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R1.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R2": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R2",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R2.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R2.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R3": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R3",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R3.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R3.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_RUB": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_RUB",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_RUB.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_RUB.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S1": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S1",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S1.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S1.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S2": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S2",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S2.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S2.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S3": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S3",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S3.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S3.drc"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S4": {
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S4",
+                                                    "objpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S4.obj",
+                                                    "type": "geometry",
+                                                    "drcpath": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S4.drc"
+                                                }
+                                            },
+                                            "materials": {
+                                                "CUSTM_07396_AJIA_MOSES_A1_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A1.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_A1_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_A1.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_A1.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_A2_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_A2.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_A2_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_A2.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_A2.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_DOC_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "name": "CUSTM_07396_AJIA_MOSES_DOC_MTL",
+                                                    "type": "material"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R1_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R1.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R1_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_R1.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_R1.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R2_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R2.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R2_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_R2.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_R2.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_R3_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_R3.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_R3_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_R3.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_R3.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_RUB_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_RUB.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_RUB.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_RUB.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S1_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S1.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S1_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_S1.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_S1.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S2_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S2.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S2_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_S2.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_S2.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S3_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S3.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S3_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_S3.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_S3.jpg"
+                                                },
+                                                "CUSTM_07396_AJIA_MOSES_S4_MTL": {
+                                                    "color": [
+                                                        1,
+                                                        1,
+                                                        1
+                                                    ],
+                                                    "map": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/CUSTM_07396_AJIA_MOSES_S4.jpg",
+                                                    "name": "CUSTM_07396_AJIA_MOSES_S4_MTL",
+                                                    "type": "material",
+                                                    "map256": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/map256/CUSTM_07396_AJIA_MOSES_S4.jpg",
+                                                    "mapPOT": "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/assestgroup/00000420-0000-4008-9000-000970000009/webglassets/mapPOT/CUSTM_07396_AJIA_MOSES_S4.jpg"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "type": "assetgroup",
+                                    "images": [
+                                        "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/productmaster/assetgroup/CUSTM_07396_AJIA_MOSES_THUMBNAIL.jpg"
+                                    ],
+                                    "isDeleted": false,
+                                    "isActive": true,
+                                    "isOptimized": false,
+                                    "isMaterialsMapOptimized": true,
+                                    "isMaterialsMapPOTOptimized": true,
+                                    "uploadType": "foyrUploaded",
+                                    "uuid": "00000420-0000-4008-9000-000970000009",
+                                    "accountId": "979ed18d-1974-4d3d-acc8-ddf00289edd4",
+                                    "code": "CUSTM_07396_AJIA_MOSES",
+                                    "createdAt": "2023-04-25T10:30:13.156Z",
+                                    "createdBy": "5ced1591d5d24470a6cffa13",
+                                    "name": "custm_07396_ajia_moses",
+                                    "updatedAt": "2024-06-04T04:41:23.013Z",
+                                    "updatedBy": "5ced1591d5d24470a6cffa13",
+                                    "id": "6447abb5251ada179d30752f"
+                                }
+                            ],
+                            "metadata": {
+                                "type": "App"
+                            },
+                            "camera": {
+                                "position": [
+                                    -2.928753524771476,
+                                    9.84275935515493,
+                                    2.70897082418426
+                                ]
+                            },
+                            "assetsMap": {
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3",
+                                "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL"
+                            },
+                            "state": {
+                                "uuid": "4BF589C8-948F-4F53-ACFA-7DED2C3BA528",
+                                "type": "stategroup",
+                                "name": "StateGroup",
+                                "logoURL": "",
+                                "startStateUUID": "",
+                                "startStateName": "",
+                                "mainLoadingImg": null,
+                                "subLoadingImg": null,
+                                "zipName": "project",
+                                "preloadBlurImages": false,
+                                "enableMultiTextureSupport": false,
+                                "enableMobileBrowserSupport": false,
+                                "enableMobileTarget": true,
+                                "mobileTargetResolution": 0.5,
+                                "preloadElementList": [],
+                                "referencedParentList": []
+                            }
+                        },
+                        "type": "fpprodtemplate",
+                        "displayName": "",
+                        "images": [],
+                        "track": [],
+                        "isDeleted": false,
+                        "isActive": true,
+                        "uploadType": "foyrUploaded",
+                        "name": "custm_07396_ajia_moses",
+                        "createdAt": "2023-04-25T10:32:22.423Z",
+                        "updatedAt": "2023-04-25T10:32:22.423Z",
+                        "id": "6447ac3691633617b1c2e3b1"
+                    }
+                ],
+                "metadata": {
+                    "type": "App"
+                },
+                "camera": {
+                    "position": [
+                        20,
+                        10,
+                        20
+                    ]
+                },
+                "assetsMap": {
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A1_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R1_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R2_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_A2_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_R3_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S1_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_RUB_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S4_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S2_MTL",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3",
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_S3_MTL"
+                },
+                "dockingAssetsMap": {
+                    "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC": "6447abb5251ada179d30752f/CUSTM_07396_AJIA_MOSES_DOC"
+                },
+                "objectsMap": {},
+                "state": {
+                    "uuid": "4BF589C8-948F-4F53-ACFA-7DED2C3BA528",
+                    "type": "stategroup",
+                    "name": "StateGroup",
+                    "logoURL": "",
+                    "startStateUUID": "",
+                    "startStateName": "",
+                    "mainLoadingImg": null,
+                    "subLoadingImg": null,
+                    "zipName": "project",
+                    "preloadBlurImages": false,
+                    "enableMultiTextureSupport": false,
+                    "enableMobileBrowserSupport": false,
+                    "enableMobileTarget": true,
+                    "mobileTargetResolution": 0.5,
+                    "projectInfo": {},
+                    "preloadElementList": [],
+                    "referencedParentList": [],
+                    "children": {}
+                },
+                "clusterMap": [],
+                "productMap": []
+            },
+            "type": "fpprodcluster",
+            "isDeleted": false,
+            "isActive": true,
+            "uploadType": "foyrUploaded",
+            "product": {
+                "trendDate": {
+                    "startdate": null,
+                    "enddate": null
+                },
+                "colors": [],
+                "properties": {
+                    "threeD": false,
+                    "isPublic": true
+                },
+                "accessAccounts": [],
+                "tags": [
+                    {
+                        "displayValue": "Willow Modular Sofa"
+                    },
+                    {
+                        "displayValue": "L-Shape sofa"
+                    },
+                    {
+                        "displayValue": "Corner sofa"
+                    },
+                    {
+                        "displayValue": " Living sofa"
+                    },
+                    {
+                        "displayValue": "Padun sofa"
+                    },
+                    {
+                        "displayValue": "Modular sofa"
+                    }
+                ],
+                "extraTags": [
+                    {
+                        "key": "shape",
+                        "value": [
+                            {
+                                "displayValue": "L-Shape\t\t\t"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "size",
+                        "value": []
+                    },
+                    {
+                        "key": "material",
+                        "value": [
+                            {
+                                "displayValue": "Leather"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "finish",
+                        "value": [
+                            {
+                                "displayValue": "Cream matte"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "style",
+                        "value": []
+                    },
+                    {
+                        "key": "other",
+                        "value": [
+                            {
+                                "displayValue": "Contemporary"
+                            }
+                        ]
+                    }
+                ],
+                "regions": [],
+                "spaces": [],
+                "images": [
+                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/productmaster/6447ac36251ada179d307553/CUSTM_07396_AJIA_MOSES_THUMBNAIL.jpg"
+                ],
+                "related_product": [],
+                "track": [],
+                "isDeleted": false,
+                "isOptimized": true,
+                "totaldownloads": 0,
+                "isAlgoliaIndexed": true,
+                "hideFromAlgolia": false,
+                "removedFromAlgolia": false,
+                "optimizedImages": [
+                    "https://foyrproductmaster.s3.ap-south-1.amazonaws.com/productmaster/6447ac36251ada179d307553/optimized/CUSTM_07396_AJIA_MOSES_THUMBNAIL.jpg"
+                ],
+                "isLinkedToCustomModel": false,
+                "uploadType": "foyrUploaded",
+                "displayName": "",
+                "punchable": false,
+                "isWallPanel": false,
+                "isWallPanelTrimEnabled": false,
+                "wallMoulding": false,
+                "inspirationUsageCnt": 0,
+                "colourOptionIds": [],
+                "niche": false,
+                "_id": "6447ac36251ada179d307553",
+                "name": "willow modular sofa",
+                "widget": "5aec2211fb2b432b24ecb378",
+                "createdBy": "5ced1591d5d24470a6cffa13",
+                "updatedBy": "5cbde097f36ced5d4fba547f",
+                "accountId": "979ed18d-1974-4d3d-acc8-ddf00289edd4",
+                "sub_product": [],
+                "related_product_obj": [],
+                "trends": [],
+                "createdAt": "2023-04-25T10:32:22.619Z",
+                "updatedAt": "2024-09-30T10:34:34.005Z",
+                "accessoryData": [
+                    {
+                        "thumbnail": "",
+                        "name": "",
+                        "handles": [
+                            {
+                                "id": [],
+                                "productCode": "",
+                                "orientationName": ""
+                            }
+                        ]
+                    }
+                ],
+                "category": "5c41cb52b155f904de1064d7",
+                "code": "CUSTM_07396_AJIA_MOSES",
+                "material": "",
+                "style": "modern",
+                "type": {
+                    "_id": "5c40722bb155f904de106312",
+                    "name": "furniture",
+                    "thumbnail": "https://foyr-temp-utils.s3.ap-south-1.amazonaws.com/neo/categories/furniture.svg"
+                },
+                "indexedOnAlgoliaAt": "2023-04-25T10:33:44.611Z",
+                "lastUpdatedOnAlgoliaAt": "2024-09-30T10:34:34.005Z",
+                "isOptimizedSuccess": true,
+                "japaneseInfo": "ソファとアームチェア ウィローモジュラーソファ 家具 ソファとセクション    CUSTM_07396_AJIA_MOSES",
+                "japaneseName": "ウィローモジュラーソファ",
+                "spanishInfo": "sofás y sillones sofá modular Willow muebles sofás y seccionales    CUSTM_07396_AJIA_MOSES",
+                "spanishName": "sofá modular Willow",
+                "categoryName": "sofas and sectional",
+                "parentCategoryName": "sofas & arm chairs"
+            },
+            "id": "6447ac36251ada179d307554"
+        }
+    ],
+    "totalCount": 1
+}
